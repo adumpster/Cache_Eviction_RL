@@ -1,0 +1,7 @@
+gymnasium>=0.29.0        # RL environment interface (OpenAI Gym successor)
+stable-baselines3>=2.3.0 # DQN implementation + training utilities
+torch>=2.0.0             # Neural network backend for SB3
+numpy>=1.24.0            # Array ops in simulator + trace generator
+matplotlib>=3.7.0        # Optional: plotting benchmark results
+tensorboard>=2.14.0      # TensorBoard logging for SB3 training
+pytest>=7.4.0            # Running the test suite
